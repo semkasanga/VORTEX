@@ -41,10 +41,10 @@ Aucune. Le prérequis technique de démarrage de M1-002 est satisfait dès que l
 
 ## 8. Tâches techniques
 
-- [ ] Vérifier les 5 parents et les 17 feuilles du tableau.
-- [ ] Compter séparément les dossiers de pilotage, dont docs/issues, docs/milestones et scripts.
-- [ ] Contrôler que chaque feuille possède son .gitkeep vide, même si elle contient désormais des modèles.
-- [ ] Documenter le contrôle et transmettre les 17 chemins à M1-002. Après initialisation, comparer les fichiers suivis à l’inventaire avec git ls-files.
+- [x] Vérifier les 5 parents et les 17 feuilles du tableau.
+- [x] Compter séparément les dossiers de pilotage, dont docs/issues, docs/milestones et scripts.
+- [x] Contrôler que chaque feuille possède son .gitkeep vide, même si elle contient désormais des modèles.
+- [x] Documenter le contrôle et transmettre les 17 chemins à M1-002. Après initialisation, comparer les fichiers suivis à l’inventaire avec git ls-files.
 
 ## 9. Fichiers concernés
 
@@ -92,7 +92,7 @@ Inventaire des chemins et comparaison du clone.
 
 ### Avant commit et push
 
-- [ ] Le relevé compte exactement 22 chemins initiaux et 17 marqueurs vides aux emplacements attendus.
+- [x] Le relevé compte exactement 22 chemins initiaux et 17 marqueurs vides aux emplacements attendus.
 - [ ] Vérifier la branche exacte, les fichiers indexés, les conflits, les fichiers sensibles et les tests applicables. Consigner les résultats et contrôler le message de chaque commit.
 - [ ] Avant push, vérifier toutes les références et les nouveaux commits. Exécuter les contrôles Git disponibles et documenter tout contrôle inapplicable.
 
@@ -127,8 +127,8 @@ Chaque commit porte une seule ligne `Issue: M1-001`. Ajouter obligatoirement `Re
 ## 17. Definition of Done
 
 - [ ] Achever le périmètre, vérifier les livrables et les critères locaux.
-- [ ] Exécuter les tests applicables et archiver les résultats.
-- [ ] Actualiser la documentation et le journal de bord.
+- [x] Exécuter les tests applicables et archiver les résultats.
+- [x] Actualiser la documentation et le journal de bord.
 - [ ] Terminer la revue locale et vérifier la conformité des commits.
 - [ ] Confirmer le push et la pull request vers develop.
 - [ ] Vérifier la CI applicable et la résolution des discussions.
@@ -137,9 +137,9 @@ Chaque commit porte une seule ligne `Issue: M1-001`. Ajouter obligatoirement `Re
 
 ## 18. Preuves de validation
 
-- Commandes exécutées
-- Résultats des tests
-- Références des commits
-- Lien de la pull request
-- Résultat de la CI
-- Limitations restantes
+- Commandes et inventaire à reprendre pour M1-002 dans le [relevé de validation](../../decisions/M1-001-structure-validation.md).
+- Résultats du 25 décembre 2026 dans le [journal](../../journal/day-001.md). Les 99 tests Git ont réussi. Le clone local restitue les 22 dossiers initiaux, les 12 dossiers de pilotage et les 17 marqueurs vides.
+- Commit d’amorçage contrôlé et cloné `1e704da620caf3f945632343a52fba65dbff1d56`. Commit de livraison à effectuer.
+- Pull request vers `develop` à créer après push.
+- Contrôles distants applicables en attente.
+- Revue du propriétaire, vérification de l’index de livraison, fusion, clonage de `develop` après fusion et fermeture à effectuer.
