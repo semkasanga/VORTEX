@@ -1,0 +1,37 @@
+{
+  "permanentBranches": [
+    "main",
+    "develop"
+  ],
+  "branchTypes": {
+    "feature": "feat",
+    "bug": "fix",
+    "docs": "docs",
+    "test": "test",
+    "chore": "chore",
+    "refactor": "refactor",
+    "ci": "ci",
+    "performance": "perf",
+    "security": "security"
+  },
+  "commitTypes": [
+    "feat",
+    "fix",
+    "docs",
+    "test",
+    "chore",
+    "refactor",
+    "ci",
+    "perf",
+    "build",
+    "style",
+    "revert"
+  ],
+  "branchPattern": "\\A([a-z]+)/((?:m[1-9][0-9]*)-[0-9]{3})-[a-z0-9]+(?:-[a-z0-9]+)*\\z",
+  "subjectPattern": "\\A([a-z]+)\\(([a-z0-9]+(?:-[a-z0-9]+)*)\\): (\\S.*)\\z",
+  "issuePattern": "\\AIssue: (M[1-9][0-9]*-[0-9]{3})\\z",
+  "referencePattern": "\\ARefs: #([1-9][0-9]*)\\z",
+  "sensitivePattern": "(?i)(?:^|/)(?:\\.env(?:\\..*)?|id_(?:rsa|ed25519|ecdsa|dsa)|credentials(?:\\..*)?|secrets?(?:\\..*)?|[^/]+\\.(?:pem|key|pfx|p12|kdbx))$",
+  "mapping": "scripts/github/issue-map.json",
+  "allowBranchDeletion": false
+}

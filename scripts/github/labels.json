@@ -1,0 +1,157 @@
+[
+  {
+    "name": "type:feature",
+    "color": "1D76DB",
+    "description": "Nouvelle fonctionnalité — Ajouter un comportement"
+  },
+  {
+    "name": "type:bug",
+    "color": "D73A4A",
+    "description": "Correction de défaut — Corriger une anomalie reproductible"
+  },
+  {
+    "name": "type:chore",
+    "color": "666666",
+    "description": "Maintenance — Entretenir les outils ou la structure"
+  },
+  {
+    "name": "type:docs",
+    "color": "0075CA",
+    "description": "Documentation — Rédiger ou réviser un document"
+  },
+  {
+    "name": "type:test",
+    "color": "5319E7",
+    "description": "Tests — Concevoir ou automatiser des vérifications"
+  },
+  {
+    "name": "type:ci",
+    "color": "006B75",
+    "description": "Intégration continue — Modifier un contrôle automatisé"
+  },
+  {
+    "name": "type:refactor",
+    "color": "C5DEF5",
+    "description": "Restructuration — Réorganiser sans changer le comportement"
+  },
+  {
+    "name": "type:security",
+    "color": "B60205",
+    "description": "Sécurité — Réduire un risque de sécurité"
+  },
+  {
+    "name": "type:performance",
+    "color": "E4E669",
+    "description": "Performance — Optimiser une mesure de performance"
+  },
+  {
+    "name": "priority:critical",
+    "color": "B60205",
+    "description": "Critique — Débloquer une livraison ou un prérequis majeur"
+  },
+  {
+    "name": "priority:high",
+    "color": "D93F0B",
+    "description": "Haute — Lever un obstacle important"
+  },
+  {
+    "name": "priority:medium",
+    "color": "FBCA04",
+    "description": "Moyenne — Planifier un travail courant"
+  },
+  {
+    "name": "priority:low",
+    "color": "0E8A16",
+    "description": "Basse — Traiter une amélioration facultative"
+  },
+  {
+    "name": "area:architecture",
+    "color": "5319E7",
+    "description": "Architecture — Définir les frontières des modules"
+  },
+  {
+    "name": "area:engine",
+    "color": "1D76DB",
+    "description": "Moteur — Piloter la charge"
+  },
+  {
+    "name": "area:client",
+    "color": "0052CC",
+    "description": "Client HTTP — Gérer les échanges HTTP"
+  },
+  {
+    "name": "area:config",
+    "color": "006B75",
+    "description": "Configuration — Configurer les paramètres"
+  },
+  {
+    "name": "area:scenario",
+    "color": "0E8A16",
+    "description": "Scénarios — Décrire les parcours"
+  },
+  {
+    "name": "area:metrics",
+    "color": "2C7A7B",
+    "description": "Métriques — Collecter des mesures"
+  },
+  {
+    "name": "area:statistics",
+    "color": "8250DF",
+    "description": "Statistiques — Calculer les agrégats"
+  },
+  {
+    "name": "area:analyzer",
+    "color": "9333EA",
+    "description": "Analyse — Interpréter les résultats"
+  },
+  {
+    "name": "area:report",
+    "color": "0969DA",
+    "description": "Rapports — Restituer les mesures"
+  },
+  {
+    "name": "area:documentation",
+    "color": "0075CA",
+    "description": "Documentation — Mettre à jour les guides"
+  },
+  {
+    "name": "area:infrastructure",
+    "color": "6B7280",
+    "description": "Infrastructure — Préparer les outils ou la CI"
+  },
+  {
+    "name": "area:testing",
+    "color": "0366D6",
+    "description": "Tests — Organiser les vérifications"
+  },
+  {
+    "name": "area:governance",
+    "color": "6741A5",
+    "description": "Gouvernance — Définir les règles du projet"
+  },
+  {
+    "name": "size:XS",
+    "color": "C2E0C6",
+    "description": "Très faible — Modifier un élément isolé"
+  },
+  {
+    "name": "size:S",
+    "color": "BFDADC",
+    "description": "Faible — Traiter un sujet limité"
+  },
+  {
+    "name": "size:M",
+    "color": "BFD4F2",
+    "description": "Moyenne — Coordonner plusieurs étapes"
+  },
+  {
+    "name": "size:L",
+    "color": "D4C5F9",
+    "description": "Élevée — Vérifier plusieurs composants"
+  },
+  {
+    "name": "size:XL",
+    "color": "F9D0C4",
+    "description": "Très élevée — Découper un travail transversal avant exécution"
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "milestone": "M1",
+  "issues": [
+    {
+      "url": "https://github.com/semkasanga/VORTEX/issues/1",
+      "id": "M1-001",
+      "number": 1
+    },
+    {
+      "url": "https://github.com/semkasanga/VORTEX/issues/2",
+      "id": "M1-005",
+      "number": 2
+    },
+    {
+      "url": "https://github.com/semkasanga/VORTEX/issues/3",
+      "id": "M1-002",
+      "number": 3
+    },
+    {
+      "url": "https://github.com/semkasanga/VORTEX/issues/4",
+      "id": "M1-006",
+      "number": 4
+    },
+    {
+      "url": "https://github.com/semkasanga/VORTEX/issues/5",
+      "id": "M1-003",
+      "number": 5
+    },
+    {
+      "url": "https://github.com/semkasanga/VORTEX/issues/6",
+      "id": "M1-007",
+      "number": 6
+    },
+    {
+      "url": "https://github.com/semkasanga/VORTEX/issues/7",
+      "id": "M1-004",
+      "number": 7
+    },
+    {
+      "url": "https://github.com/semkasanga/VORTEX/issues/8",
+      "id": "M1-008",
+      "number": 8
+    },
+    {
+      "url": "https://github.com/semkasanga/VORTEX/issues/9",
+      "id": "M1-011",
+      "number": 9
+    },
+    {
+      "url": "https://github.com/semkasanga/VORTEX/issues/10",
+      "id": "M1-014",
+      "number": 10
+    },
+    {
+      "url": "https://github.com/semkasanga/VORTEX/issues/11",
+      "id": "M1-009",
+      "number": 11
+    },
+    {
+      "url": "https://github.com/semkasanga/VORTEX/issues/12",
+      "id": "M1-015",
+      "number": 12
+    },
+    {
+      "url": "https://github.com/semkasanga/VORTEX/issues/13",
+      "id": "M1-017",
+      "number": 13
+    },
+    {
+      "url": "https://github.com/semkasanga/VORTEX/issues/14",
+      "id": "M1-010",
+      "number": 14
+    },
+    {
+      "url": "https://github.com/semkasanga/VORTEX/issues/15",
+      "id": "M1-012",
+      "number": 15
+    },
+    {
+      "url": "https://github.com/semkasanga/VORTEX/issues/16",
+      "id": "M1-013",
+      "number": 16
+    },
+    {
+      "url": "https://github.com/semkasanga/VORTEX/issues/17",
+      "id": "M1-018",
+      "number": 17
+    },
+    {
+      "url": "https://github.com/semkasanga/VORTEX/issues/18",
+      "id": "M1-016",
+      "number": 18
+    }
+  ],
+  "repository": "semkasanga/VORTEX"
+}

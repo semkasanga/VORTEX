@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+# Git lance le hook depuis la racine du dépôt de travail.
+if command -v pwsh >/dev/null 2>&1; then
+    shell=pwsh
+elif command -v powershell.exe >/dev/null 2>&1; then
+    shell=powershell.exe
+else
+    echo "PowerShell introuvable. Installer ou rendre accessible un interpréteur compatible." >&2
+    exit 1
+fi
+exec "$shell" -NoProfile -NonInteractive -File "./scripts/git/run-checks.ps1" -PreCommit

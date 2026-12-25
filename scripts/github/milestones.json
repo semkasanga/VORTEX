@@ -1,0 +1,9 @@
+[
+  {
+    "id": "M1",
+    "title": "M1 — Fondations du projet",
+    "issueCount": 18,
+    "finalIssue": "M1-016",
+    "description": "Établir les fondations de VORTEX en 18 issues. Livrer un socle Go reproductible, une architecture documentée, un suivi structuré, un GitFlow simplifié avec main et develop, des contrôles Git testés, une CI opérationnelle et des protections vérifiées. Le propriétaire contrôle les promotions et les publications. Les fonctionnalités métier restent hors périmètre."
+  }
+]

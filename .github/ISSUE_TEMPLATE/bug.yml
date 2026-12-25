@@ -1,0 +1,116 @@
+name: "Défaut"
+description: "Décrire une anomalie reproductible."
+title: "[Défaut] "
+body:
+  - type: textarea
+    id: bug-1
+    attributes:
+      label: "Description"
+      description: "Préciser les éléments utiles à la reproduction ou à la validation."
+    validations:
+      required: true
+  - type: textarea
+    id: bug-2
+    attributes:
+      label: "Environnement"
+      description: "Préciser les éléments utiles à la reproduction ou à la validation."
+    validations:
+      required: true
+  - type: textarea
+    id: bug-3
+    attributes:
+      label: "Étapes de reproduction"
+      description: "Préciser les éléments utiles à la reproduction ou à la validation."
+    validations:
+      required: true
+  - type: textarea
+    id: bug-4
+    attributes:
+      label: "Comportement observé"
+      description: "Préciser les éléments utiles à la reproduction ou à la validation."
+    validations:
+      required: true
+  - type: textarea
+    id: bug-5
+    attributes:
+      label: "Comportement attendu"
+      description: "Préciser les éléments utiles à la reproduction ou à la validation."
+    validations:
+      required: true
+  - type: textarea
+    id: bug-6
+    attributes:
+      label: "Journaux pertinents"
+      description: "Retirer les secrets et les données personnelles avant de joindre les extraits."
+    validations:
+      required: false
+  - type: textarea
+    id: bug-7
+    attributes:
+      label: "Tests de régression"
+      description: "Préciser les entrées et résultats attendus ou justifier l’absence de test."
+    validations:
+      required: true
+  - type: textarea
+    id: bug-8
+    attributes:
+      label: "Critères de correction"
+      description: "Énumérer les résultats observables et les contrôles locaux et distants."
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: "Référence de l’issue"
+      description: "Indiquer l’identifiant local et le numéro GitHub réel si attribué."
+    validations:
+      required: true
+  - type: textarea
+    id: branch
+    attributes:
+      label: "Branche et type principal"
+      description: "Indiquer le nom exact de la branche et le type principal."
+    validations:
+      required: true
+  - type: textarea
+    id: base
+    attributes:
+      label: "Branche de départ et branche d’intégration"
+      description: "Indiquer develop pour les deux et préciser toute exception autorisée."
+    validations:
+      required: true
+  - type: textarea
+    id: local
+    attributes:
+      label: "Critères locaux"
+      description: "Lister les contrôles avant commit et push."
+    validations:
+      required: true
+  - type: textarea
+    id: remote
+    attributes:
+      label: "Critères distants"
+      description: "Décrire les vérifications après push."
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: "Tests obligatoires"
+      description: "Décrire les scénarios et résultats attendus ou justifier les absences."
+    validations:
+      required: true
+  - type: textarea
+    id: documents
+    attributes:
+      label: "Documentation obligatoire"
+      description: "Préciser les documents et le journal à actualiser."
+    validations:
+      required: true
+  - type: textarea
+    id: review
+    attributes:
+      label: "Conditions de pull request, de fusion et de fermeture"
+      description: "Prévoir les preuves, la CI, la revue, la fusion dans develop et la fermeture explicite."
+    validations:
+      required: true
